@@ -1,85 +1,179 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,20:071A2B,45:003B5C,75:0066FF,100:00E5FF&height=250&section=header&text=RAFAEL%20WILLIAM&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=CODE%20%E2%80%A2%20AUTOMATION%20%E2%80%A2%20AI&descAlignY=60&descSize=20&animation=twinkling" width="100%"/>
+<!-- ═══════════════════════════════════════════════════════════ -->
+
+<!--                         HERO                                -->
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020617,20:071A2B,45:003B5C,70:0057FF,100:00E5FF&section=header&text=RAFAEL%20WILLIAM&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=DEVELOPER%20%E2%80%A2%20AUTOMATION%20%E2%80%A2%20AI&descAlignY=58&descSize=21&animation=twinkling" width="100%"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=900&lines=%3E+Initializing+Rafael+William...;%3E+Estudante+de+ADS+%F0%9F%8E%93;%3E+Developer+em+forma%C3%A7%C3%A3o+%F0%9F%92%BB;%3E+Building+automations+%E2%9A%A1;%3E+Connecting+APIs+%F0%9F%94%97;%3E+Exploring+AI+%F0%9F%A7%A0;%3E+Always+learning.+Always+building.+%F0%9F%9A%80" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2300&pause=650&color=00E5FF&center=true&vCenter=true&width=900&lines=%3E+Hello%2C+World!+%F0%9F%91%8B;%3E+Rafael+William+%7C+ADS+Student+%F0%9F%8E%93;%3E+Code+%2B+Automation+%2B+AI;%3E+Python+%7C+C+%7C+TypeScript+%7C+Node.js;%3E+n8n+%7C+Claude+%7C+APIs+%7C+Webhooks;%3E+Building+the+future%2C+one+workflow+at+a+time+%F0%9F%9A%80" alt="Typing animation"/>
 
 <br><br>
 
 <img src="https://komarev.com/ghpvc/?username=rafaelwdev&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS"/>
 
-</div>
+ 
 
----
-
-<div align="center">
-
-## 👋 Olá, eu sou Rafael William
-
-### 🎓 Estudante de Análise e Desenvolvimento de Sistemas
-
-### 💻 Developer em formação
-
-### 🤖 Automações • Integrações • Inteligência Artificial
+<a href="https://github.com/rafaelwdev?tab=followers">
+<img src="https://img.shields.io/github/followers/rafaelwdev?style=for-the-badge&color=0066FF&labelColor=050505&label=FOLLOWERS"/>
+</a>
 
 </div>
 
 <br>
 
-> 🚀 **Transformando ideias em código e processos manuais em automações inteligentes.**
+<!-- ═══════════════════════════════════════════════════════════ -->
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e apaixonado por tecnologia, programação e automação.
+<!--                         INTRO                              -->
 
-Gosto de explorar como **código + APIs + workflows + inteligência artificial** podem ser combinados para criar soluções mais rápidas, inteligentes e eficientes.
+<!-- ═══════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+# 👾 `HELLO, I'M RAFAEL`
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=1000&color=7DD3FC&center=true&vCenter=true&width=750&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Developer+em+forma%C3%A7%C3%A3o;Apaixonado+por+automa%C3%A7%C3%B5es+e+IA;Sempre+aprendendo.+Sempre+construindo." />
+
+</div>
+
+<br>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="220">
+
+### 🎓
+
+**ADS**
+
+Estudante de
+Análise e Desenvolvimento de Sistemas
+
+</td>
+
+<td align="center" width="220">
+
+### 💻
+
+**DEVELOPMENT**
+
+Programação, aplicações
+e soluções digitais
+
+</td>
+
+<td align="center" width="220">
+
+### ⚡
+
+**AUTOMATION**
+
+Workflows, APIs,
+webhooks e n8n
+
+</td>
+
+<td align="center" width="220">
+
+### 🧠
+
+**AI**
+
+IA, Claude e
+integrações inteligentes
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br>
+
+> ### `💡 Transformar ideias em código. Transformar processos em automações.`
+
+Sou **Rafael William**, estudante de **Análise e Desenvolvimento de Sistemas**, interessado em desenvolvimento, automação e inteligência artificial.
+
+Meu foco é aprender constantemente e transformar conhecimento em **projetos, integrações e soluções automatizadas**.
 
 ---
 
-# ⚡ O que eu faço
+# ⚡ `WHAT I DO`
 
 <div align="center">
 
 <table>
 <tr>
 
-<td width="250" align="center">
+<td width="50%" valign="top">
 
-## 💻
+## 💻 Desenvolvimento
 
-### Desenvolvimento
+```text
+▸ Python
+▸ C
+▸ TypeScript
+▸ JavaScript
+▸ Node.js
+```
 
-Programação e criação de soluções utilizando diferentes linguagens e tecnologias.
-
-</td>
-
-<td width="250" align="center">
-
-## 🤖
-
-### Automações
-
-Criação de workflows para eliminar tarefas repetitivas e otimizar processos.
+Criação de scripts, aplicações e soluções utilizando diferentes tecnologias.
 
 </td>
 
-<td width="250" align="center">
+<td width="50%" valign="top">
 
-## 🔗
+## 🤖 Automação
 
-### Integrações
+```text
+▸ n8n
+▸ APIs
+▸ Webhooks
+▸ Workflows
+▸ Integrações
+```
 
-Conexão entre APIs, sistemas, serviços e diferentes plataformas.
+Automação de processos e conexão entre diferentes serviços e sistemas.
 
 </td>
 
-<td width="250" align="center">
+</tr>
 
-## 🧠
+<tr>
 
-### IA
+<td width="50%" valign="top">
 
-Exploração de inteligência artificial para criar soluções mais inteligentes.
+## 🧠 Inteligência Artificial
+
+```text
+▸ Claude
+▸ AI Workflows
+▸ Automação com IA
+▸ Integrações
+```
+
+Exploração de IA para criar processos mais inteligentes e eficientes.
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🚀 Aprendizado
+
+```text
+▸ Projetos reais
+▸ Experimentação
+▸ Boas práticas
+▸ Novas tecnologias
+```
+
+Construindo, testando e evoluindo constantemente.
 
 </td>
 
@@ -90,352 +184,279 @@ Exploração de inteligência artificial para criar soluções mais inteligentes
 
 ---
 
-# 🛠️ Tech Stack
+# 🛠️ `TECH STACK`
 
 <div align="center">
 
-### 👨‍💻 Linguagens
+### 🔥 Core
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=python,c,typescript,javascript&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,c,typescript,javascript&theme=dark&perline=4"/>
 
 <br><br>
 
-### ⚙️ Desenvolvimento & Ferramentas
+### ⚙️ Runtime & Tools
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=nodejs,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,git,github,vscode&theme=dark&perline=4"/>
 
 <br><br>
 
-### 🤖 Automação & IA
+### 🤖 Automation & AI
 
 <br>
 
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
 <img src="https://img.shields.io/badge/Claude-CC785C?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/APIs-00E5FF?style=for-the-badge&logoColor=050505"/>
+<img src="https://img.shields.io/badge/API-00E5FF?style=for-the-badge&logoColor=050505"/>
 <img src="https://img.shields.io/badge/Webhooks-0066FF?style=for-the-badge&logoColor=white"/>
 
 </div>
 
 ---
 
-# 🤖 Automações & Workflows
+# 🤖 `AUTOMATION LAB`
 
 <div align="center">
 
-### ⚡ Transformando processos manuais em sistemas automatizados
+### ⚡ Onde processos encontram código e inteligência artificial.
 
 <br>
 
 <table>
 <tr>
 
-<td align="center" width="170">
+<td align="center" width="150">
 
 ### 💡
 
-**IDEIA**
+**INPUT**
 
 <br>
 
-Identificar o processo
+Ideia / Problema
 
 </td>
 
-<td align="center" width="50">
+<td align="center">
 
-➜
+**→**
 
 </td>
 
-<td align="center" width="170">
+<td align="center" width="150">
 
 ### 🔗
 
-**API / WEBHOOK**
+**CONNECT**
 
 <br>
 
-Conectar sistemas
+API / Webhook
 
 </td>
 
-<td align="center" width="50">
+<td align="center">
 
-➜
+**→**
 
 </td>
 
-<td align="center" width="170">
+<td align="center" width="150">
 
 ### ⚡
-
-**n8n**
-
-<br>
-
-Construir workflow
-
-</td>
-
-</tr>
-
-<tr>
-<td colspan="5" align="center">
-
-⬇️
-
-</td>
-</tr>
-
-<tr>
-
-<td align="center" width="170">
-
-### 🧠
-
-**CLAUDE / IA**
-
-<br>
-
-Processar informações
-
-</td>
-
-<td align="center">
-
-➜
-
-</td>
-
-<td align="center" width="170">
-
-### ⚙️
-
-**AUTOMAÇÃO**
-
-<br>
-
-Executar ações
-
-</td>
-
-<td align="center">
-
-➜
-
-</td>
-
-<td align="center" width="170">
-
-### 🚀
-
-**RESULTADO**
-
-<br>
-
-Processo otimizado
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<img src="https://img.shields.io/badge/n8n-Automa%C3%A7%C3%B5es-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/APIs-Integra%C3%A7%C3%B5es-00E5FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Webhooks-Conex%C3%B5es-0066FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Claude-Intelig%C3%AAncia%20Artificial-CC785C?style=for-the-badge&logo=anthropic&logoColor=white"/>
-
-<br><br>
-
-### ⚡ Automatizar → Integrar → Otimizar → Escalar
-
-</div>
-
----
-
-# 🧠 Atualmente estudando
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-CC785C?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/APIs-00E5FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Webhooks-0066FF?style=for-the-badge"/>
-
-<br><br>
-
-`PROGRAMMING`   `AUTOMATION`   `APIs`   `AI`   `WORKFLOWS`
-
-</div>
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rafaelwdev&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=050505&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&rank_icon=github"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelwdev&layout=compact&langs_count=8&hide_border=true&bg_color=050505&title_color=00E5FF&text_color=FFFFFF"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="65%" src="https://streak-stats.demolab.com?user=rafaelwdev&hide_border=true&background=050505&ring=00E5FF&fire=0066FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777"/>
-
-</div>
-
----
-
-# 📈 GitHub Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rafaelwdev&bg_color=050505&color=00E5FF&line=0066FF&point=FFFFFF&area=true&hide_border=true&custom_title=Rafael%20William%20%E2%80%94%20Contribution%20Graph"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/rafaelwdev/rafaelwdev/output/github-contribution-grid-snake-dark.svg" width="90%" alt="GitHub Contribution Snake"/>
-
-<br>
-
-<sub>Minha atividade no GitHub transformada em uma animação 🐍</sub>
-
-</div>
-
----
-
-# 💡 Mindset
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="180">
-
-### 📚
-
-**LEARN**
-
-<br>
-
-Aprender continuamente
-
-</td>
-
-<td align="center" width="50">
-
-→
-
-</td>
-
-<td align="center" width="180">
-
-### 🛠️
 
 **BUILD**
 
 <br>
 
-Transformar conhecimento em projetos
+n8n Workflow
 
 </td>
 
-<td align="center" width="50">
+<td align="center">
+
+**→**
+
+</td>
+
+<td align="center" width="150">
+
+### 🧠
+
+**THINK**
+
+<br>
+
+Claude / AI
+
+</td>
+
+<td align="center">
+
+**→**
+
+</td>
+
+<td align="center" width="150">
+
+### 🚀
+
+**OUTPUT**
+
+<br>
+
+Automação
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=500&color=00E5FF&center=true&vCenter=true&width=850&lines=%5B+SYSTEM+%5D+Workflow+initialized...;%5B+INPUT+%5D+Manual+process+detected;%5B+n8n+%5D+Workflow+executing...;%5B+CLAUDE+%5D+AI+processing...;%5B+API+%5D+Request+completed;%5B+OUTPUT+%5D+Automation+successful+%E2%9C%85" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/AUTOMATE-00E5FF?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/INTEGRATE-0066FF?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/OPTIMIZE-7C3AED?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/SCALE-EC4899?style=for-the-badge&labelColor=050505"/>
+
+</div>
+
+---
+
+# 🧠 `CURRENTLY LEARNING`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-Advanced%20Practice-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-Programming-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+
+<br>
+
+<img src="https://img.shields.io/badge/TypeScript-Development-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+
+<br>
+
+<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-AI-CC785C?style=for-the-badge&logo=anthropic&logoColor=white"/>
+
+<br><br>
+
+`APIs`   `WEBHOOKS`   `REST`   `JSON`   `WORKFLOWS`   `AI`
+
+</div>
+
+---
+
+# 📊 `GITHUB ANALYTICS`
+
+<div align="center">
+
+<img height="185" src="https://github-readme-stats.vercel.app/api?username=rafaelwdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=050505&title_color=00E5FF&icon_color=00E5FF&text_color=E2E8F0&rank_icon=github"/>
+
+<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelwdev&layout=compact&langs_count=8&hide_border=true&bg_color=050505&title_color=00E5FF&text_color=E2E8F0"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=rafaelwdev&theme=transparent&hide_border=true&background=050505&ring=00E5FF&fire=0066FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B"/>
+
+</div>
+
+---
+
+# 📈 `ACTIVITY`
+
+<div align="center">
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=rafaelwdev&bg_color=050505&color=00E5FF&line=0066FF&point=FFFFFF&area_color=003B5C&area=true&hide_border=true&custom_title=RAFAEL%20WILLIAM%20%E2%80%94%20GITHUB%20ACTIVITY"/>
+
+</div>
+
+---
+
+# 🏆 `ACHIEVEMENTS`
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=rafaelwdev&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="95%"/>
+
+</div>
+
+---
+
+# 🧩 `MINDSET`
+
+<div align="center">
+
+<table>
+<tr>
+
+<td align="center" width="160">
+
+### 📚
+
+**LEARN**
+
+Aprender
+
+</td>
+
+<td width="40" align="center">
 
 →
 
 </td>
 
-<td align="center" width="180">
+<td align="center" width="160">
+
+### 🛠️
+
+**BUILD**
+
+Construir
+
+</td>
+
+<td width="40" align="center">
+
+→
+
+</td>
+
+<td align="center" width="160">
 
 ### ⚡
 
 **AUTOMATE**
 
-<br>
-
-Eliminar processos repetitivos
+Automatizar
 
 </td>
 
-</tr>
-</table>
-
-<br>
-
-<table>
-<tr>
-
-<td align="center" width="180">
-
-### 🧪
-
-**PRACTICE**
-
-<br>
-
-Aprender fazendo
-
-</td>
-
-<td align="center" width="50">
+<td width="40" align="center">
 
 →
 
 </td>
 
-<td align="center" width="180">
+<td align="center" width="160">
 
 ### 🚀
 
-**CREATE**
-
-<br>
-
-Construir soluções
-
-</td>
-
-<td align="center" width="50">
-
-→
-
-</td>
-
-<td align="center" width="180">
-
-### 📈
-
 **EVOLVE**
 
-<br>
-
-Melhorar constantemente
+Evoluir
 
 </td>
 
@@ -444,58 +465,53 @@ Melhorar constantemente
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=LEARN+%E2%86%92+BUILD+%E2%86%92+AUTOMATE+%E2%86%92+EVOLVE+%F0%9F%9A%80"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=700&lines=LEARN+%E2%86%92+BUILD+%E2%86%92+AUTOMATE+%E2%86%92+EVOLVE;KEEP+CODING.+KEEP+CREATING.+%F0%9F%9A%80"/>
 
 </div>
 
 ---
 
-# 🚀 Projetos
+# 🚀 `PROJECTS`
 
 <div align="center">
 
-<a href="https://github.com/rafaelwdev?tab=repositories">
-
-<img src="https://img.shields.io/badge/🔎%20EXPLORAR%20MEUS%20PROJETOS-00E5FF?style=for-the-badge&labelColor=050505&color=00E5FF"/>
-
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Exploring+ideas...;%E2%9A%A1+Building+projects...;%F0%9F%A4%96+Creating+automations...;%F0%9F%9A%80+More+projects+coming+soon..." />
 
 <br><br>
 
-**💻 Desenvolvimento**
-**⚡ Automações**
-**🔗 Integrações**
-**🧠 Inteligência Artificial**
+<a href="https://github.com/rafaelwdev?tab=repositories">
+
+<img src="https://img.shields.io/badge/%F0%9F%94%8E%20EXPLORE%20MY%20REPOSITORIES-00E5FF?style=for-the-badge&labelColor=050505&color=00E5FF"/>
+
+</a>
 
 </div>
 
 ---
 
-# 🌐 Vamos nos conectar?
+# 🌐 `CONNECT`
 
 <div align="center">
 
 <a href="https://github.com/rafaelwdev">
-<img src="https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/GITHUB-050505?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
  
 
 <a href="https://www.linkedin.com/in/rafaelwdev">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
 </a>
 
  
 
 <a href="https://www.instagram.com/raael.affz">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=FFFFFF"/>
 </a>
 
 <br><br>
 
-📸 **Instagram:** `@raael.affz`
-
-💼 **LinkedIn:** `rafaelwdev`
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=%40raael.affz;%40rafaelwdev;Let's+build+something+awesome!+%F0%9F%9A%80"/>
 
 </div>
 
@@ -505,10 +521,19 @@ Melhorar constantemente
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=%3E+Thanks+for+visiting+my+profile!+%F0%9F%91%BE;%3E+Keep+learning.;%3E+Keep+building.;%3E+Keep+automating.+%E2%9A%A1" />
+## 👾 `SYSTEM STATUS`
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING-00E5FF?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/MODE-BUILDING-0066FF?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/FOCUS-AUTOMATION-7C3AED?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/ENERGY-∞-EC4899?style=for-the-badge&labelColor=050505"/>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,25:0066FF,55:003B5C,80:071A2B,100:050505&height=170&section=footer&animation=twinkling" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=%3E+Thanks+for+visiting+my+profile!+%F0%9F%91%BE;%3E+Keep+learning.;%3E+Keep+building.;%3E+Keep+automating.;%3E+See+you+in+the+next+commit.+%F0%9F%9A%80"/>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,25:0066FF,50:003B5C,75:071A2B,100:020617&height=190&section=footer&animation=twinkling" width="100%"/>
 
 </div>

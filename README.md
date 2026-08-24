@@ -14,12 +14,12 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=rafaelwdev&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=rafaelwilliamdev&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS"/>
 
  
 
-<a href="https://github.com/rafaelwdev?tab=followers">
-<img src="https://img.shields.io/github/followers/rafaelwdev?style=for-the-badge&color=0066FF&labelColor=050505&label=FOLLOWERS"/>
+<a href="https://github.com/rafaelwilliamdev?tab=followers">
+<img src="https://img.shields.io/github/followers/rafaelwilliamdev?style=for-the-badge&color=0066FF&labelColor=050505&label=FOLLOWERS"/>
 </a>
 
 </div>
@@ -359,9 +359,9 @@ Automação
 
 <div align="center">
 
-<img height="185" src="https://github-readme-stats.vercel.app/api?username=rafaelwdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=050505&title_color=00E5FF&icon_color=00E5FF&text_color=E2E8F0&rank_icon=github"/>
+<img height="185" src="https://github-readme-stats.vercel.app/api?username=rafaelwilliamdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=050505&title_color=00E5FF&icon_color=00E5FF&text_color=E2E8F0&rank_icon=github" alt="GitHub Stats"/>
 
-<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelwdev&layout=compact&langs_count=8&hide_border=true&bg_color=050505&title_color=00E5FF&text_color=E2E8F0"/>
+<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelwilliamdev&layout=compact&langs_count=8&hide_border=true&bg_color=050505&title_color=00E5FF&text_color=E2E8F0" alt="Top Languages"/>
 
 </div>
 
@@ -369,7 +369,7 @@ Automação
 
 <div align="center">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=rafaelwdev&theme=transparent&hide_border=true&background=050505&ring=00E5FF&fire=0066FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=rafaelwilliamdev&theme=transparent&hide_border=true&background=050505&ring=00E5FF&fire=0066FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B" alt="GitHub Streak"/>
 
 </div>
 
@@ -379,7 +379,7 @@ Automação
 
 <div align="center">
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=rafaelwdev&bg_color=050505&color=00E5FF&line=0066FF&point=FFFFFF&area_color=003B5C&area=true&hide_border=true&custom_title=RAFAEL%20WILLIAM%20%E2%80%94%20GITHUB%20ACTIVITY"/>
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=rafaelwilliamdev&bg_color=050505&color=00E5FF&line=0066FF&point=FFFFFF&area_color=003B5C&area=true&hide_border=true&custom_title=RAFAEL%20WILLIAM%20%E2%80%94%20GITHUB%20ACTIVITY" alt="GitHub Activity Graph"/>
 
 </div>
 
@@ -389,7 +389,7 @@ Automação
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=rafaelwdev&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="95%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=rafaelwilliamdev&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="95%" alt="GitHub Trophies"/>
 
 </div>
 
@@ -479,7 +479,7 @@ Evoluir
 
 <br><br>
 
-<a href="https://github.com/rafaelwdev?tab=repositories">
+<a href="https://github.com/rafaelwilliamdev?tab=repositories">
 
 <img src="https://img.shields.io/badge/%F0%9F%94%8E%20EXPLORE%20MY%20REPOSITORIES-00E5FF?style=for-the-badge&labelColor=050505&color=00E5FF"/>
 
@@ -493,7 +493,7 @@ Evoluir
 
 <div align="center">
 
-<a href="https://github.com/rafaelwdev">
+<a href="https://github.com/rafaelwilliamdev">
 <img src="https://img.shields.io/badge/GITHUB-050505?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
@@ -511,7 +511,7 @@ Evoluir
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=%40raael.affz;%40rafaelwdev;Let's+build+something+awesome!+%F0%9F%9A%80"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=%40raael.affz;%40rafaelwilliamdev;Let's+build+something+awesome!+%F0%9F%9A%80"/>
 
 </div>
 

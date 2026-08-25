@@ -493,37 +493,21 @@ Evoluir
 
 <div align="center">
 
-<a href="https://github.com/rafaelwilliamdev">
-<img src="https://img.shields.io/badge/GITHUB-050505?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
-
-&nbsp;
-
-<a href="https://www.linkedin.com/in/rafaelwdev">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
-</a>
-
-&nbsp;
-
-<a href="https://www.instagram.com/raael.affz">
-<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=FFFFFF"/>
-</a>
-
-&nbsp;
-
 <a href="https://linktr.ee/rafaelwilliamdev">
+
 <img src="https://img.shields.io/badge/LINKTREE-43E55E?style=for-the-badge&logo=linktree&logoColor=FFFFFF"/>
+
 </a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=%40rafaelwilliamdev;%40rafaelwdev;%40raael.affz;Find+all+my+links+on+Linktree+%F0%9F%94%97;Let's+build+something+awesome!+%F0%9F%9A%80"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=%40rafaelwilliamdev;%40rafaelwdev;%40raael.affz;All+my+links+in+one+place+%F0%9F%94%97;Let's+build+something+awesome!+%F0%9F%9A%80"/>
 
 <br><br>
 
 <a href="https://linktr.ee/rafaelwilliamdev">
 
-**🔗 LINKTREE — TODOS OS MEUS LINKS**
+**🔗 ENCONTRE-ME EM TODAS AS REDES**
 
 </a>
 
